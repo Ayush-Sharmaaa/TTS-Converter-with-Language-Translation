@@ -116,6 +116,7 @@ This project is open source and available under the MIT License.
 
 **Ayush Sharma**
 
+Artificial Intelligence & Machine Learning 
 - GitHub: https://github.com/Ayush-Sharmaaa
 
 ⭐ If you found this project useful, consider giving it a star!
